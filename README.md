@@ -17,10 +17,9 @@
 
 ## 🛠 Requirements
 
-- **Unity**: Version 2020.3 LTS or later (recommended).
+- **Unity**: 2022.3 LTS (the project was made with 2022.3.61f1).
 - **TextMeshPro**: Pre-installed in Unity (check via *Window > Package Manager*).
-- **AR Foundation**: Install via Package Manager.
-- **ARKit XR Plugin**: For iOS deployment.
+- **AR Foundation 5.2** and **ARKit XR Plugin 5.2**: already listed in `Packages/manifest.json`, so Unity installs them when the project opens.
 - **iOS Device**: App tested on iPhone 14.
 
 ---
@@ -28,8 +27,8 @@
 ## 🚀 Setup Instructions
 
 ### 1. Open the Project
-- Clone or download the zipped Unity project folder.
-- Open it using Unity Hub.
+- Clone the repo and open the folder in Unity Hub.
+- The first open takes a few minutes while Unity rebuilds its `Library/` cache (it isn't stored in git).
 
 ### 2. Import Required Packages
 - TextMeshPro (if not auto-imported).
@@ -91,4 +90,4 @@ This project is for educational use. You may modify and share with attribution t
 ---
 
 ## 📬 Contact  
-For feedback, bugs, or questions, contact the developer email.
+For feedback, bugs or questions, please [open an issue](https://github.com/danielmorodolu/ARBIOLOGYFLASHCARDS/issues).
